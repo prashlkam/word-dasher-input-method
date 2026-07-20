@@ -1,0 +1,18 @@
+[package]
+name = "dasher-app"
+description = "Word-Dasher: a cross-platform Dasher-style zooming input method with word prediction"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "word-dasher"
+path = "src/main.rs"
+
+[dependencies]
+dasher-core = { path = "../dasher-core" }
+anyhow = "1"
+directories = "6"
+eframe = "0.32"
+env_logger = "0.11"
+log = "0.4"

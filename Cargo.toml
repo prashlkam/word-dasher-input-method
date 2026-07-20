@@ -1,0 +1,13 @@
+[workspace]
+resolver = "2"
+members = ["crates/dasher-core", "crates/dasher-app"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+repository = "https://github.com/prashlkam/word-dasher-input-method"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
